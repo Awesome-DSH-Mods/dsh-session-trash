@@ -8,6 +8,14 @@ DeepSeek Harness has **Archive**, but no way to actually delete a Session. This 
 
 Deletion is two-step by design: the Session's storage directory is moved into a Trash folder first, and only an explicit permanent delete removes it. Restoring moves the original directory back, so the history returns byte for byte.
 
+## Install
+
+```sh
+dsh plugin --profile web add github:Awesome-DSH-Mods/dsh-session-trash
+```
+
+Replace `web` with your profile name if needed. The command installs the bundle and adds it to the profile's bundle list, so there is no separate enable step. The package is plain JavaScript with no build script, so a GitHub install also needs no `allowBuilds` approval. Then start DSH Web, or restart it if it is already running, and refresh the page once.
+
 ## Features
 
 - **Hover Trash icon** — appears with the row's other hover actions (Archive and Pin) and in the Session's keyboard focus strip.
@@ -29,7 +37,15 @@ Deletion is two-step by design: the Session's storage directory is moved into a 
 
 The Trash feature is not available for other persistence backends (for example SQLite), because they do not expose one moveable directory per Session. The plugin refuses such operations instead of guessing.
 
-## Installation
+## Installation options
+
+### From a running DSH Web
+
+Open **Plugins → Add plugin** and enter:
+
+```text
+https://github.com/Awesome-DSH-Mods/dsh-session-trash
+```
 
 ### From the local directory (development)
 
@@ -45,7 +61,7 @@ Or use the profile CLI with the same directory path:
 dsh plugin --profile web add /absolute/path/to/dsh-session-trash
 ```
 
-Then enable **Session trash** in **Plugins** if it is not enabled, and reload the page once so the Client half gets the new bundle. This is a normal DSH bundle and can also be installed from a Git URL once the repository is pushed.
+A local directory install is linked to the checkout, not copied; do not delete or move that checkout while the plugin is installed. Reload the page once so the Client half gets the new bundle.
 
 ### Files
 

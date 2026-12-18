@@ -4,6 +4,14 @@
   "description": "Delete sessions from the DSH sidebar into a recoverable Trash, with restore and permanent-delete controls in Settings.",
   "type": "module",
   "license": "MIT",
+  "homepage": "https://github.com/Awesome-DSH-Mods/dsh-session-trash#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Awesome-DSH-Mods/dsh-session-trash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Awesome-DSH-Mods/dsh-session-trash/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",
