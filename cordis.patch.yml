@@ -1,0 +1,6 @@
+# dsh-session-trash bundle layer: inserts the Host row that owns the Trash
+# routes and its local trash directory. The Client half loads through
+# package.json's dsh.client section.
+- insert:
+    - id: session-trash
+      name: dsh-session-trash

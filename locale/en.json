@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session trash",
+    "description": "Delete sessions from the sidebar into a recoverable Trash. Use the Trash icon when hovering a session, or choose Delete session from its ... menu. Open Settings → Trash to restore sessions, restore all, delete entries permanently, or delete all permanently. Deleting stops running work, moves the session log into a local trash folder, and preserves the session's workspace and archive/pin state for restore. Attachments and project files stay untouched."
+  }
+}
